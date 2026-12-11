@@ -1,0 +1,1 @@
+"""CampusPay test suite."""
